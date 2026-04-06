@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data protection in HTML</title>
+</head>
+<body>
+  <H1>Data Protection</H1>  
+   <form action="" method="get" enctype="multipart/form-data">
+    <label for="search">Enter Keyword to search</label>
+    <input type="search" placeholder="Enter keyword to search" name="search" id="search" required>
+    <button type="submit" name="searches" title="search">search</button>
+   </form>
+   <h2>Data Protection 2</h2>
+    <form action="" method="post" enctype="multipart/form-data">
+        <label for="name">Name</label><br>
+         <input type="text" name="fname" id="name" placeholder="Enter Full name" value="Emeka Okafor" required>
+         <button type="submit" name="submit" title="submit">Submit</button>
+    </form>
+    <h2>Data Protection 3</h2>
+    <form action="" method="post" enctype="application/x-www-form-urlencoded">
+        <label for="email"></label><br>
+        <input type="email" name="pname" placeholder="Enter emial address" id="email" required>
+        <button type="submit" name="email" title="email">Submit</button>
+    </form>
+    <h2>Data protection 4</h2>
+    <form action="" method="post" enctype="multipart/form-data">
+        <label for="password"></label><br>
+        <input type="password" placeholder="Enter password" id="password" required>
+        <button type="submit" name="password" title="password">Password</button>
+    </form>
+    <h2>Password Data</h2>
+    <form action="" method="post" enctype="multipart/form-data">
+        <label for="mypassword">Password</label><br>
+        <input type="password" name="mypassword" id="mypassword" placeholder="password" required> 
+        <a type="button" id="mybut">Show psd</a><p/>
+        <button type="submit" name="mypassword" title="Submits">Submit</button>
+    </form>
+    <h2>Password Data</h2>
+    <form action="" method="post" enctype="multipart/form-data">
+        <label for="mypassword">Password</label><br>
+        <input type="password" name="mypassword" id="mypassword" placeholder="password" required>
+        <a type="button" id="myzite">Show psd</a><p/>
+        <button type="submit" name="mypassword" title="Submits">Submit</button>
+    </form>
+    <p id="pet"></p>
+    <p class="pat"></p>
+    <i></i>
+    <p id="mat"></p>
+    <i>I am learning javascript</i>
+    <p id="mayor"></p>
+    <p id="hob"></p>
+    <p id="myg"></p>
+    <p id="hat"></p>
+    <p id="esola"></p>
+    <p id="miko"></p>
+    <p id="mama"></p>
+    <script>
+        var a = 65;
+        console.log(a);
+        var x = 100;
+        console.log(x);
+        const k = 45;
+        console.log(k);
+        let d = 76;
+        console.log(d);
+        var p = 108;
+        document.getElementById("pet").innerHTML = p;
+        var g = 178;
+        document.getElementsByClassName("pat")[0].innerHTML = g;
+        var y = "I am learning javascript at Vsasf Tech ICT Academy, Enugu"
+        document.getElementsByTagName("i")[0].innerHTML= y;
+        var queen = "Coding is interesting";
+        document.getElementById("mat").innerHTML = queen;
+        var f = 67;
+        document.write(f);//slows down loading speed of a web page
+        var n = "Mayor is handsome";
+        //alert(n);
+        //data type
+        //string data type
+        var v ="Adaobi is a pretty damasel";
+        console.log(typeof(v));
+        //number or integer
+        var gas = 78;
+        console.log(typeof(gas));
+        var das = 89.65;
+        console.log(typeof(das));
+        //null data type
+        var ds = null;
+        console.log(ds);
+        //boolean data type 
+        var fag = 5 > 9;
+        console.log(fag);
+        console.log(typeof(fag));
+        var haf = true;
+        console.log(typeof(haf));
+        var kim = false;
+        console.log(typeof(kim));
+        //undefined data type
+        var kam ;
+        console.log(kam);
+        //data structure
+        //array
+        var student = ["Amaka Ugwu","Obinna Umeh","Ilo Grace"]
+        console.log(student);
+        console.log(typeof(student));
+        //object
+        var result ={sn:1,name:"Uguwu Fabian",subject:"Maths",score:54}
+        console.log(result);
+    </script>
+    <!--<script src="javascript/jazz.js" lang="javascript"></script>-->
+    <script>
+        var t = document.createElement("script");
+        t.src="javascript/jazz.js";
+        t.lang= "javascript";
+        document.body.appendChild(t);
+    </script>
+</body>
+</html>
